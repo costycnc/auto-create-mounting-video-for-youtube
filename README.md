@@ -1,6 +1,6 @@
 # Hybrid AI Video Dubbing & Auto-Editing Pipeline (Colab + Local PC)
 
-An automated workflow to analyze, cut, speed up repetitive steps, and generate AI voiceovers (Italian & English) for tutorial videos using **Google Gemini** and **Piper TTS** on Google Colab (`colab*research*google*com`), while rendering the final high-resolution video locally on your PC using **FFmpeg** (with hardware acceleration support).
+An automated workflow to analyze, cut, speed up repetitive steps, and generate AI voiceovers (Italian & English) for tutorial videos using **Google Gemini** and **Piper TTS** on Google Colab (`colab.research.google.com`), while rendering the final high-resolution video locally on your PC using **FFmpeg** (with hardware acceleration support).
 
 ---
 
