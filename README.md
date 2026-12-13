@@ -20,7 +20,7 @@ An automated workflow to analyze, cut, speed up repetitive steps, and generate A
    * If your original video is **already under 50–100 MB**, you don't even need to compress it—just rename a copy to `video_low_watsapp.mp4` and upload it directly.
    * For larger files, send the original video to yourself via WhatsApp (enable **HD** if the video contains small screen text) and download it, or use any other video compression tool to reduce the file size. Rename the resulting file to `video_low_watsapp.mp4` (or match the filename set inside the script).
 2. **Customize `prompt.txt`:** Edit the top section (`CONTESTO EDUCATIVO DEL VIDEO`) to match your video's topic.
-3. **Open Google Colab** (`colab*research*google*com`) and install the required dependencies:
+3. **Open Google Colab** (`colab.research.google.com`) and install the required dependencies:
    ```bash
    !pip install -q google-genai pydantic piper-tts pydub beautifulsoup4 requests
    !apt-get -qq install -y ffmpeg
