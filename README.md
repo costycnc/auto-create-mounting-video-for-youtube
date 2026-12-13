@@ -1,12 +1,12 @@
 # Hybrid AI Video Dubbing & Auto-Editing Pipeline (Colab + Local PC)
 
-An automated workflow to analyze, cut, speed up repetitive steps, and generate AI voiceovers (Italian & English) for tutorial videos using **Google Gemini** and **Piper TTS** on Google Colab (`colab*https://google.com`), while rendering the final high-resolution video locally on your PC using **FFmpeg** (with hardware acceleration support).
+An automated workflow to analyze, cut, speed up repetitive steps, and generate AI voiceovers (Italian & English) for tutorial videos using **Google Gemini** and **Piper TTS** on Google Colab (`colab*research*google*com`), while rendering the final high-resolution video locally on your PC using **FFmpeg** (with hardware acceleration support).
 
 ---
 
 ## Repository Files
 
-* **`1genera_con_colab-video compresso con watsapp.py`**: Runs on **Google Colab**. Analyzes a lightweight compressed video (`video_low_watsapp.mp4`) using Gemini AI, generates the editing timeline (`piano_montaggio.json`), local neural voiceover + background music (`audio_completo.mp3`), subtitles (`subtitles.srt`), and YouTube SEO metadata (`descrizione_youtube.txt`).
+* **`1genera_con_colab-video compresso con watsapp.py`**: Runs on **Google Colab**. Analyzes a lightweight video (`video_low_watsapp.mp4`) using Gemini AI, generates the editing timeline (`piano_montaggio.json`), local neural voiceover + background music (`audio_completo.mp3`), subtitles (`subtitles.srt`), and YouTube SEO metadata (`descrizione_youtube.txt`).
 * **`2finale con video originale.py`**: Runs on your **Local PC**. Cuts, speeds up repetitive sections, adds overlays/outro (`costycnc*it`), and merges the generated audio track directly onto your original high-resolution video (`video_originale.mp4`).
 * **`prompt.txt`**: Customizable instructions telling Gemini how to structure the hook, cut boring parts, apply speed-ups (up to `2.0x`), and write synchronized narration and YouTube chapters.
 
@@ -16,9 +16,11 @@ An automated workflow to analyze, cut, speed up repetitive steps, and generate A
 
 ### Step 1: Cloud Analysis & Audio Generation (Google Colab)
 
-1. **Prepare a lightweight video:** Send your original video to yourself via WhatsApp (enable **HD** if the video contains small screen text) and download it. Rename it to `video_low_watsapp.mp4` (or match the filename inside the script).
+1. **Prepare a lightweight video:**
+   * If your original video is **already under 50–100 MB**, you don't even need to compress it—just rename a copy to `video_low_watsapp.mp4` and upload it directly.
+   * For larger files, send the original video to yourself via WhatsApp (enable **HD** if the video contains small screen text) and download it, or use any other video compression tool to reduce the file size. Rename the resulting file to `video_low_watsapp.mp4` (or match the filename set inside the script).
 2. **Customize `prompt.txt`:** Edit the top section (`CONTESTO EDUCATIVO DEL VIDEO`) to match your video's topic.
-3. **Open Google Colab** (`colab*https://google.com`) and install the required dependencies:
+3. **Open Google Colab** (`colab*research*google*com`) and install the required dependencies:
    ```bash
    !pip install -q google-genai pydantic piper-tts pydub beautifulsoup4 requests
    !apt-get -qq install -y ffmpeg
