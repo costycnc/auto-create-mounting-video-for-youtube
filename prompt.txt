@@ -1,0 +1,39 @@
+CONTESTO EDUCATIVO DEL VIDEO:
+- Argomento principale: [Es. Come creare fiori di lavanda artigianali con scovolini e nastro-flora]
+- Problema risolto: [Es. Realizzare decorazioni floreali realistiche in modo facile e veloce]
+- Soluzione mostrata nel video: [Es. Modelliamo gli scovolini per creare i petali, li assembliamo sullo stelo con nastro adesivo e rifiniamo con foglie verdi]
+
+---
+Analizza questo video tutorial muto e restituisci SOLO un blocco JSON valido (nessun testo prima o dopo il JSON) con questa esatta struttura:
+
+{
+  "hook": "MM:SS-MM:SS",
+  "hook_narration": "Frase coinvolgente e breve in italiano per l'anteprima iniziale",
+  "keep_clips": [
+    {
+      "start": "MM:SS",
+      "end": "MM:SS",
+      "speed": 1.0,
+      "narration": "Frase breve e sintetica in italiano su ciò che accade nella clip (oppure stringa vuota)",
+      "url": ""
+    }
+  ],
+  "outro_narration": "Frase finale memorabile in italiano per salutare e invitare a iscriversi al canale",
+  "titles": [
+    "Titolo SEO 1 in italiano",
+    "Titolo SEO 2 in italiano",
+    "Titolo SEO 3 in italiano"
+  ],
+  "description": "Descrizione completa in italiano con capitoli e hashtag"
+}
+
+REGOLE RIGIDE DA RISPETTARE NEL JSON:
+1. "hook": scegli 4-5 secondi del risultato finale del video (il lavoro completato) da mettere all'inizio (00:00) come anteprima visiva.
+2. "hook_narration": scrivi in ITALIANO una frase coinvolgente di massimo 8-10 parole (durata lettura 3.5-4 secondi) per catturare l'attenzione sull'anteprima iniziale.
+3. "keep_clips": elenca SOLO i tratti utili del video in ordine cronologico, tagliando tempi morti, attese ed errori (portando il tutorial a circa 2-3 minuti, oppure mantenendo il ritmo rapido se è un video corto/verticale).
+4. "speed" (VELOCIZZAZIONE PARTI NOIOSE - MASSIMO 2.0): imposta 1.0 per i passaggi importanti o le spiegazioni chiave. Imposta un valore tra 1.5 e massimo 2.0 (velocità accelerata 1.5x - 2x, MAI superiore a 2.0) nelle fasi manuali lunghe, noiose o ripetitive (es. arrotolare molti petali, avvolgere il nastro sul gambo, incollaggi ripetuti). ATTENZIONE AL SINCRONO: se imposti "speed": 2.0 su una clip originale di 12 secondi, la clip nel video finale durerà solo 6 secondi (12 / 2 = 6s), quindi adatta la lunghezza di "narration" alla durata EFFETTIVA accelerata (circa 13-15 parole per 6 secondi).
+5. "narration" (TONO DISCORSIVO E FLUIDO): racconta in ITALIANO naturale e scorrevole ciò che accade sullo schermo, collegando le azioni tra loro con transizioni morbide e punteggiatura (es. "Ora andiamo a...", "Una volta completato questo passaggio...", "Successivamente passiamo a..."). Evita frasi telegrafiche o spezzate: scrivi periodi completi e ben ritmati, mantenendo però una media di circa 1,8 - 2,0 parole al secondo rispetto alla durata EFFETTIVA della clip (dopo l'eventuale accelerazione) per garantire un sincrono perfetto senza accavallamenti. Se una clip mostra solo il proseguimento di un'azione già spiegata, lascia "".
+6. "url": lascia sempre "" a meno che nel video non venga aperto esplicitamente un sito web da mostrare a schermo per 3.8 secondi.
+7. "outro_narration": scrivi in ITALIANO una frase finale d'impatto (10-12 parole) per la schermata conclusiva, che ringrazi per la visione e inviti a iscriversi al canale per altri tutorial creativi.
+8. "titles": scrivi 3 titoli SEO in italiano per YouTube, ciascuno rigorosamente inferiore ai 100 caratteri.
+9. "description": scrivi la descrizione YouTube SEO in italiano basata sul video, con capitoli e hashtag pertinenti.
